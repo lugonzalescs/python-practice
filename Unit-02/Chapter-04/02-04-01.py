@@ -8,7 +8,7 @@ elif D == 3:
 elif D == 4:
     print("Wednesday")
 elif D == 5:
-    print("Thrusday")
+    print("Thursday")
 elif D == 6:
     print("Friday")
 elif D == 7:
