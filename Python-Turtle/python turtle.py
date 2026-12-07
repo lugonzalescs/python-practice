@@ -1,0 +1,11 @@
+import turtle
+franklin = turtle.Turtle()
+print(f'franklin\'s speed: {franklin.speed()}.')
+franklin.speed(1)
+print(f'franklin\'s speed: {franklin.speed()}.')
+print(f'franklin\'s position: {franklin.pos()}.')
+print(f'franklin\'s fill colour: {franklin.fillcolor()}.')
+print(f'franklin\'s pen size: {franklin.pensize()}.')
+franklin.shape('turtle')
+franklin.fillcolor('green')
+franklin.pensize(5)
